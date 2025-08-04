@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+     font-family:  Poppins, sans-serif;
+}
+.fundo-topo {
+    background-color: #2f86d6;
+    width: 100%;
+    padding: 35px 0;
+    position: relative;
+}
+.container-topo {
+    width: 1024px;
+    margin: 0 auto;
+    
+}
+.container-topo img {
+    width: 80px;
+    margin-left: 10%;
+}
+.container-topo h1 {
+    color: #000;
+    font-size: 40px;
+    position: absolute;
+    top: 40px;
+    left: 450px;
+}
+.container-topo p{
+    color: #fff;
+    position: absolute;
+    top: 90px;
+    left: 450px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.container-topo .links {
+    position: absolute;
+    top: 80px;
+    right: 15%;
+    font-size: 18PX;
+}
+.links a {
+    text-decoration: none;
+    color: #fff;
+    margin-right: 25px;
+    font-weight: 500;}
+    /* Tabela de Preços */
+
+.container-tabela {
+    width: 100%;
+    margin: 0 auto;
+    padding: 100px 0;
+}
+.tabela {
+    width: 1024px;
+    margin: 0 auto;
+    
+}
+.tabela-cabecalho {
+    background-color: #f6f6f6;
+}
+.linha-invisivel {
+   
+    background-color: #fff;
+}
+.tabela-cabecalho h2 {
+    font-size: 30px;
+    color: #000;
+    text-align: center;
+    padding: 5px 0;
+}
+.tabela-cabecalho p {
+    font-size: 10px;
+    color: #a8a4a4;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px 0;
+
+}
+tbody td{
+    border: 1px solid #f6f6f6;
+}
+.conteudo-tabela {
+    padding:10px 0;
+    text-align: center;
+    font-size: 14px;
+    color: #000;
+   
+    
+}
+
+
+.coluna-um {
+    padding: 20px 20px;
+    text-align: left;
+    font-weight: bold;
+    background-color: #f6f6f6;
+
+}
+.bola-azul{
+   width: 20px;
+  height: 20px;
+  margin: auto;
+  background-color: #2f86d6;
+  border-radius: 100px;
+}
+
+.rodape{
+    width: 100%;
+    background-color: #2f86d6;
+    padding: 20px 0;
+    margin-top: 100px;
+    position: relative;
+    height: 200px;
+    
+}
+.rodape img {
+    width: 100px;
+    margin-left: 40%;
+    margin-top: 0px;
+}
+.rodape h1 {
+    color: #000;
+    font-size: 40px;
+    text-align: center;
+    margin-top: 10px;
+    position: absolute;
+    left: 48%;
+    top: 30px;
+}
+.rodape h4 {
+    color: #fff;
+    font-size: 16px;
+    text-align: center;
+    margin-top: 10px;
+    position: absolute;
+    left: 48%;
+    top: 80px;
+}
+.rodape p {
+    color: #fff;
+    margin-top: 20px ;
+    text-align: center;
+    font-size: 16px;
+    font-weight: bold;
+    position: absolute;
+    left: 35%;
+    top: 120px;
+}
+.Dev {
+    width: 100%;
+    background-color: #f6f6f6;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 16px;
+    color: #000;
+    font-weight: 600;
+}
+.Dev p {
+    margin: 0;
+}
+
+.Dev span {
+    color: #2f86d6;
+    font-weight: bold;
+}

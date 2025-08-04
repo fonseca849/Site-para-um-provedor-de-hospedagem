@@ -1,0 +1,269 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:  Poppins, sans-serif;}
+.topo {
+    background-color: #fff;
+    width: 1024px;
+    padding: 35px 0;
+}
+.topo img {
+    width: 100px;
+    margin-left: 23%;
+}
+.topo h1 {
+    color: #000;
+    font-size: 40px;
+    position: absolute;
+    top: 35px;
+    left: 350px;
+}
+.topo p{
+    color: #2f86d6;
+    position: absolute;
+    top: 100px;
+    left: 350px;
+    font-size: 16px;
+    font-weight: bold;
+}
+.topo .links {
+    position: absolute;
+    top: 80px;
+    right: 15%;
+    font-size: 18PX;
+}
+.links a {
+    text-decoration: none;
+    color: #000;
+    margin-right: 25px;
+    font-weight: 500;
+}
+/* Banner */
+.fundo-banner{
+    background-color: #2f86d6;
+    width: 100%;
+    padding: 35px 0;
+}
+.banner {
+    width: 1024px;
+    position: relative;
+}
+/* Texto do Banner */
+.texto-banner {
+    color: #fff;
+    width: 470px;
+    position: absolute;
+    top: 50px;
+    left: 25%;
+}.texto-banner p{
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+.texto-banner h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+/*imagem do Banner */
+.imagem-banner {
+    margin-left: 750px;
+    width: 50%;
+}
+/* 1º anuncio */
+.fundo-primeiro-anuncio {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #233032;
+    position: relative;
+}
+.primeiro-anuncio {
+    width: 1024px;
+    margin: 0 auto;
+    color: #fff;
+}
+.primeiro-anuncio h2 p {
+    width: 600px;
+}
+.primeiro-anuncio a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #2f86d6;
+    padding: 10px 20px;
+    font-weight: bold;
+    position: absolute;
+    top: 50px;
+    right: 25%;
+}
+/*informaçoes*/
+.informacoes {
+    width:100%;
+    padding: 100px 0;
+    margin-bottom: 250px;
+}
+.informacoes h2 {
+   text-align: center;
+   width: 900px;
+   margin: 0 auto;
+}
+/*span da pagina*/
+span {
+    color: #2f86d6;
+}
+.container-img{
+    width: 1024px;
+    margin: 0 auto;
+    
+}
+.img-container {
+    width: 33%;
+    float: left;
+    text-align: center;
+    padding: 40px;
+}
+.img-container h2 {
+    color: #000;
+    font-size: 20px;
+    text-align: center;
+    width: 100%;
+    padding: 10px 0;
+}
+.img-container p {
+    color: #000;
+    font-size: 14px;
+    text-align: center;
+    width: 100%;
+    padding: 10px 0;
+}
+
+.img-container img{
+    width: 100px;
+}
+/*tabela de preços*/
+.fundo-tabela{
+    width: 100%;
+    background-color: #f6f6f6;
+    height: 100vh;
+    padding: 100px 0;
+}
+.tabela {
+    width: 1024px;
+    margin: 0 auto;
+    padding: 20px;
+    box-shadow: 10px 10px 20px 10px rgba(47, 134, 214, 1);
+     background-color: #fff;
+}
+.tabela caption {
+    font-size: 30px;
+    color: #000;
+    text-align: center;
+    padding: 40px 0;
+    font-weight: bold;
+    text-align: center;
+}
+
+   
+    
+
+
+.linha-cabecalho-titulo {
+    color: #000;
+}
+.linha-cabecalho-descricao th {
+    font-size: 15px;
+    padding: 10px;
+    text-align: center;
+    width: 100px;
+    color: #a8a4a4;
+   
+}
+.linha-cabecalho-img img {
+    width: 150px;
+}
+.corpo-tabela td {
+    font-size: 15px;
+    padding: 10px;
+    text-align: center;
+    width: 100px;
+}
+.linha-usuario, .linha-GB, .linha-suporte {
+    background-color: #a8a4a4;
+    
+}
+/* 2º anuncio */
+.fundo-segundo-anuncio {
+    width: 100%;
+    padding: 40px 0;
+    background-color: #2f86d6;
+    position: relative;
+}
+.segundo-anuncio {
+    width: 1024px;
+    margin: 0 auto;
+    color: #fff;
+}
+.segundo-anuncio h2 p {
+    width: 600px;
+}
+.segundo-anuncio a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #233032;
+    padding: 10px 20px;
+    font-weight: bold;
+    position: absolute;
+    top: 50px;
+    right: 25%;
+}
+.rodape{
+    position: relative;
+}
+.logo-rodape {
+    width: 320px;
+    margin-left: 23%
+}
+.logo-rodape img {
+    width: 100px;
+    margin-left: 75%;
+    margin-top: 30px;
+
+}
+.logo-rodape h1 {
+    color: #000;
+    font-size: 40px;
+    position: absolute;
+    top: 30px;
+    left: 46%;
+}
+.logo-rodape p{
+    color: #2f86d6;
+    position: absolute;
+    top: 85px;
+    left: 46%;
+    font-size: 16px;
+    font-weight: bold;
+}
+.contato-rodape {
+    width: 1024px;
+    margin: 0 auto;
+  padding: 80px 0;
+    font-size: 18PX;
+    text-align: center;
+}
+.contato-rodape p {
+    color: #000;
+    margin-bottom: 20px;
+    font-weight:600;
+}
+.dev{
+    color: #000;
+    background-color: #f6f6f6;
+    font-weight: 600;
+    text-decoration: none;
+    margin: 0 auto;
+    padding: 20px 0;
+    text-align: center;
+}
+.dev p {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
